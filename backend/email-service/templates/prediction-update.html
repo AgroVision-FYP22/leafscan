@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plant Disease Prediction Results</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        margin: 0;
+        padding: 0;
+        background-color: #f0f8f0;
+      }
+      .container {
+        max-width: 600px;
+        margin: 0 auto;
+        background-color: #ffffff;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+      }
+      .header {
+        background: linear-gradient(135deg, #2e7d32, #4caf50);
+        color: white;
+        padding: 30px 20px;
+        text-align: center;
+      }
+      .header h1 {
+        margin: 0;
+        font-size: 24px;
+      }
+      .content {
+        padding: 30px 20px;
+      }
+      .greeting {
+        color: #2e7d32;
+        font-size: 18px;
+        margin-bottom: 20px;
+      }
+      .prediction-card {
+        background: linear-gradient(135deg, #e8f5e8, #c8e6c9);
+        border-left: 4px solid #4caf50;
+        padding: 20px;
+        margin: 20px 0;
+        border-radius: 8px;
+      }
+      .plant-image {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        border-radius: 8px;
+        margin: 15px 0;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      }
+      .confidence-badge {
+        background-color: #4caf50;
+        color: white;
+        padding: 8px 16px;
+        border-radius: 20px;
+        font-weight: bold;
+        display: inline-block;
+        margin: 10px 0;
+      }
+      .section {
+        margin: 25px 0;
+        padding: 15px;
+        background-color: #f9fff9;
+        border-radius: 8px;
+        border: 1px solid #c8e6c9;
+      }
+      .section h3 {
+        color: #2e7d32;
+        margin-top: 0;
+        font-size: 16px;
+        border-bottom: 2px solid #4caf50;
+        padding-bottom: 5px;
+      }
+      .section-content {
+        color: #333;
+        font-size: 14px;
+        line-height: 1.7;
+        text-align: justify;
+        margin: 15px 0;
+      }
+      .footer {
+        background-color: #2e7d32;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        font-size: 14px;
+      }
+      .disease-name {
+        color: #d32f2f;
+        font-weight: bold;
+        font-size: 20px;
+      }
+      .plant-name {
+        color: #2e7d32;
+        font-weight: bold;
+        font-size: 18px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>🌱 Plant Disease Prediction Results</h1>
+        <p>Your plant health analysis is ready</p>
+      </div>
+
+      <div class="content">
+        <div class="greeting">Hello {{ user_name }},</div>
+
+        <p>
+          We've completed the analysis of your plant image. Here are the
+          detailed results:
+        </p>
+
+        <div class="prediction-card">
+          <div class="plant-name">Plant: {{ plant_name }}</div>
+          <div class="disease-name">Disease Detected: {{ disease }}</div>
+          <div class="confidence-badge">Confidence: {{ confidence }}%</div>
+
+          {% if image_url %}
+          <img src="{{ image_url }}" alt="Plant Image" class="plant-image" />
+          {% endif %}
+        </div>
+
+        <div class="section">
+          <h3>📋 Description</h3>
+          <div class="section-content">{{ description }}</div>
+        </div>
+
+        {% if symptoms %}
+        <div class="section">
+          <h3>🔍 Symptoms</h3>
+          <div class="section-content">{{ symptoms }}</div>
+        </div>
+        {% endif %} {% if causes %}
+        <div class="section">
+          <h3>🦠 Causes</h3>
+          <div class="section-content">{{ causes }}</div>
+        </div>
+        {% endif %} {% if spread_mechanisms %}
+        <div class="section">
+          <h3>📡 How It Spreads</h3>
+          <div class="section-content">{{ spread_mechanisms }}</div>
+        </div>
+        {% endif %} {% if care_advices %}
+        <div class="section">
+          <h3>💚 Care & Treatment Advice</h3>
+          <div class="section-content">{{ care_advices }}</div>
+        </div>
+        {% endif %}
+      </div>
+
+      <div class="footer">
+        <p>🌿 Thank you for using our Plant Disease Detection Service</p>
+        <p>Keep your plants healthy and thriving!</p>
+      </div>
+    </div>
+  </body>
+</html>

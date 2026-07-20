@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "LeafScan",
+    "slug": "leafscan",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "owner": "pulindu1",
+    "userInterfaceStyle": "automatic",
+    "scheme": "leafscan",
+    "linking": {
+      "prefixes": ["leafscan://"]
+    },
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.leafscan.app"
+    },
+    "web": {
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-web-browser",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app accesses your photos to let you select a profile picture.",
+          "cameraPermission": "The app accesses your camera to let you take a new profile picture."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "b8373d63-8a1d-4ab7-9515-e6967febc3ff"
+      }
+    }
+  }
+}

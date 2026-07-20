@@ -1,0 +1,6 @@
+[submodule "Web-app"]
+	path = Web-app
+	url = https://github.com/AgroVision-FYP22/Web-app.git
+[submodule "Mobile-app"]
+	path = Mobile-app
+	url = https://github.com/AgroVision-FYP22/Mobile-app.git

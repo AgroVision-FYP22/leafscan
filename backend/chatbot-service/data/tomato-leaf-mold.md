@@ -1,0 +1,11 @@
+### Tomato: Leaf Mold
+
+Tomato Leaf Mold is a fungal disease that primarily affects the leaves of tomato plants, especially those grown in greenhouses or high tunnels where humidity is often high. While it rarely kills plants, severe infections can lead to significant defoliation, reduced photosynthesis, and lower fruit yield.
+
+This disease is caused by the fungus Passalora fulva (formerly Cladosporium fulvum). The fungus thrives in conditions of high relative humidity and moderate temperatures.
+
+Managing humidity and air circulation are key for leaf mold control: Ventilation: In greenhouses and high tunnels, ensure good ventilation to reduce humidity. Use fans and open vents when possible. Spacing: Space plants adequately to allow for good air movement between them. Pruning: Prune lower leaves and suckers to improve air circulation within the plant canopy and remove older, more susceptible leaves. Watering: Water plants at the base in the morning to allow foliage to dry quickly. Avoid overhead irrigation. Resistant varieties: Plant tomato varieties that are resistant to leaf mold, if available. Fungicide application: Fungicides can be used as a preventative measure or at the first sign of disease, especially in enclosed growing environments. Consult with a local agricultural expert for specific product recommendations and timing.
+
+Spores of the Passalora fulva fungus are spread by air currents, splashing water, and even on clothing or tools. The disease is highly favored by high relative humidity (above 85%) and moderate temperatures (65-77°F or 18-25°C). Spores can germinate and infect leaves under these conditions, and the fungus can rapidly produce new spores, leading to quick spread.
+
+Leaf symptoms: Yellowish-green spots appear on the upper surface of older leaves. These spots may be somewhat indistinct at first. On the underside of these spots, a characteristic olive-green to brown, velvety fungal growth develops. This is the most distinctive symptom. As the disease progresses, the spots enlarge, merge, and the affected leaves may turn yellow, then brown, and eventually shrivel and die. Premature defoliation can occur. Fruit symptoms (less common): Occasionally, the fungus can infect the fruit, causing dark, leathery spots, usually near the stem end. However, leaf symptoms are far more common and severe.

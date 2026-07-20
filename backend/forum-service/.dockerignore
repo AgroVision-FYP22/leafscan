@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Tests and reports
+tests/
+*.html
+*.xml
+coverage*
+.pytest_cache/
+
+# Git
+.git/
+.gitignore
+
+# Node / frontend caches if any
+node_modules/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Docker
+Dockerfile*
+.dockerignore
+
+# Local env files (mount at runtime instead)
+.env
+.env.*

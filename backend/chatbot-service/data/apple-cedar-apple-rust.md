@@ -1,0 +1,11 @@
+### Apple: Cedar Apple Rust
+
+Cedar Apple Rust is a fungal disease that requires two different types of host plants to complete its life cycle: apple (or crabapple) trees and cedar (or juniper) trees. It can cause significant damage to apple leaves and fruit, reducing yield and fruit quality.
+
+This disease is caused by the fungus Gymnosporangium juniperi-virginianae. The fungus spends part of its life cycle on cedar/juniper trees, forming galls, and the other part on apple/crabapple trees.
+
+Manage both host plants: If possible, remove cedar or juniper trees within a few hundred feet of your apple orchard, as they are the alternate host for the fungus. If removing cedars is not an option, prune out galls from cedar trees before they produce spores in the spring. Choose resistant varieties: When planting new apple trees, select varieties that are resistant to Cedar Apple Rust. Fungicide applications: Fungicides can be applied to apple trees during the spring when spores are being released from cedar galls. Timing is crucial for effective control.
+
+In the spring, after a soaking rain, orange, jelly-like spore horns emerge from galls on cedar trees. These spores are then carried by wind to nearby apple or crabapple trees, infecting leaves, fruit, and sometimes twigs. Later in the season, spores produced on the apple trees are carried back to cedar trees, completing the life cycle.
+
+Apple leaf symptoms: Small, bright yellow-orange spots appear on the upper surface of leaves in late spring or early summer. These spots gradually enlarge and turn orange-red. Later in the summer, small, tube-like structures (aecia) develop on the underside of these spots. These structures release spores that infect cedar trees. Severely infected leaves may turn yellow and drop prematurely. Apple fruit symptoms: Similar yellow-orange spots can appear on the fruit, often near the blossom end. These spots can develop into raised, orange lesions with tube-like structures, making the fruit unmarketable and sometimes causing it to be deformed. Cedar/Juniper symptoms: Hard, brown, woody galls (round growths) form on cedar twigs. These galls can range in size from small to several inches across. In wet spring weather, these galls swell and produce bright orange, jelly-like spore horns, which are very noticeable.

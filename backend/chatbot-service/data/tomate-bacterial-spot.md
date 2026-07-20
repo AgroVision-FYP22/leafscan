@@ -1,0 +1,11 @@
+### Tomato: Bacterial Spot
+
+Bacterial spot is a common and potentially devastating disease of tomato and pepper plants, especially in warm, humid climates. It can cause significant damage to leaves, stems, and fruit, leading to reduced yield and fruit quality.
+
+This disease is caused by several closely related species of bacteria belonging to the genus Xanthomonas. The bacteria can be seed-borne and can survive in plant debris in the soil.
+
+Prevention and sanitation are key for managing bacterial spot: Use certified disease-free seeds and transplants: Always start with clean planting material to avoid introducing the bacteria. Crop rotation: Rotate tomatoes and peppers with non-host crops for at least two years to reduce bacterial populations in the soil. Sanitation: Remove and destroy infected plant debris at the end of the growing season. Avoid working in the garden when plants are wet, as this can spread the bacteria. Pruning and staking: Prune lower leaves to improve air circulation and stake plants to keep foliage off the ground, reducing leaf wetness. Copper-based bactericides: Copper-based sprays can help protect plants, but they are most effective when applied preventatively or at the very first sign of disease. Resistance to copper can be an issue in some areas. Consult with a local agricultural expert for specific recommendations.
+
+The bacteria are easily spread by splashing rain, overhead irrigation, wind, and even by workers handling wet plants. Warm (75-86°F or 24-30°C) and humid conditions are ideal for disease development and spread. The bacteria can enter plants through natural openings or small wounds.
+
+Leaf symptoms: Small, dark, water-soaked spots appear on leaves. These spots often have a greasy or translucent appearance. As the spots enlarge, their centers may dry out and turn brown, sometimes with a yellow halo around them. Severely infected leaves may turn yellow, then brown, and drop prematurely, leading to defoliation. Stem symptoms: Dark, elongated lesions can appear on stems and petioles (leaf stalks). Fruit symptoms: Small, dark, raised spots appear on green fruit. These spots may have a water-soaked margin. As the fruit ripens, the spots may become sunken and scab-like, with a brown, corky center. These lesions can make the fruit unmarketable and provide entry points for other rot organisms.
